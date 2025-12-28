@@ -1,0 +1,109 @@
+@import 'colors.css';
+
+* {
+    border: none;
+    border-radius: 0px;
+
+    font-family: "Adwaita Sans", "JetBrains Mono Nerd Font Propo", sans-serif;
+    font-weight: bold;
+
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+tooltip {
+    background: @surface_dim;
+    border: 1px solid @outline;
+    border-radius: 12px;
+}
+
+tooltip label {
+    color: @on_surface;
+    padding: 6px;
+}
+
+#workspaces {
+    background-color: @surface_dim;
+    padding: 5px 3px;
+    margin: 0 0 0 12px;
+    border-radius: 18px;
+    border: 1px solid @surface_container_low;
+    color: @on_surface;
+}
+
+#workspaces button {
+    padding: 0px 6px;
+    margin: 0px 3px;
+    border-radius: 45px;
+    color: transparent;
+    background-color: @surface_container_low;
+}
+
+#workspaces button.focused {
+	background-color: @primary;
+	color: @surface_dim;
+	min-width: 45px;
+	font-size: 13px;
+        transition: all 0.3s ease-in-out;
+}
+
+#workspaces button:hover {
+    background-color: @secondary;
+    color: @surface_dim;
+    border-radius: 16px;
+    min-width: 45px;
+    background-size: 400% 400%;
+    transition: all 0.3s ease-in-out;
+}
+
+#workspaces button.urgent {
+    background-color: @primary_container;
+    color: @surface_dim;
+    border-radius: 16px;
+    min-width: 45px;
+    background-size: 400% 400%;
+    transition: all 0.3s ease-in-out;
+}
+
+#pulseaudio,
+#network,
+#clock,
+#custom-cava,
+#tray,
+#custom-notification {
+    background-color: @surface_dim;
+    padding: 0 15px 0 15px; 
+    margin: 0 9px 0 9px;
+    border-radius: 45px;
+    border: 1px solid @surface_container_low;
+
+}
+
+#clock {
+    color: @primary;
+}
+
+#custom-notification {
+    color: @primary;
+}
+
+#pulseaudio {
+    color: @primary;
+}
+
+#network {
+    color: @primary;
+}
+
+#custom-cava {
+    color: @primary;
+}
+
+#tray {
+    color: @on_surface;
+}

@@ -1,0 +1,37 @@
+/*****----- Global Properties -----*****/
+@import                          "config.rasi"
+
+/* ~/.config/rofi/wallpaper-grid.rasi */
+configuration {
+    show-icons: true;
+}
+
+window {
+    width: 60%;
+    height: 60%;
+    border: 2px;
+    border-radius: 10px;
+}
+
+listview {
+    columns: 4;
+    lines: 3;
+    cycle: false;
+    layout: vertical;
+}
+
+element {
+    orientation: vertical;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+element-icon {
+    size: 150px; /* Tamaño de la previsualización */
+    horizontal-align: 0.5;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+}

@@ -1,0 +1,40 @@
+/*
+ * Matugen Template for SwayNC
+ */
+
+/* BASIC COLORS */
+@define-color foreground #e4e0ef;
+@define-color background #1b1a25;
+@define-color cursor #c5c0ff;
+
+/* COLOR PALETTE MAPPING */
+
+/* background-alt */
+@define-color color1 #2a2934;
+
+/* urgent */
+@define-color color2 #ffb4ab;
+
+/* selected */
+@define-color color3 #c5c0ff;
+
+/* Extra */
+@define-color color4 #d0bfe7;
+
+/* hover */
+@define-color color5 #e0b9ee;
+
+/* selected (Central Control Toggles) */
+@define-color color6 #e3dfff;
+
+/* Remaining colors. */
+@define-color color0 #13121c;
+@define-color color7 #e4e0ef;
+@define-color color8 #928f9c;
+@define-color color9 #93000a;
+@define-color color10 #e3dfff;
+@define-color color11 #ecdcff;
+@define-color color12 #f7d8ff;
+@define-color color13 #e4e0ef;
+@define-color color14 #4f33ff;
+@define-color color15 #393843;

@@ -1,0 +1,7 @@
+# ===================== BORDERS COLORS ============================
+client.focused          #c5c0ff #c5c0ff #2400a2 #d0bfe7 #c5c0ff
+client.focused_inactive #474551 #13121c #c8c4d3 #474551 #474551
+client.unfocused        #35333f #13121c #c8c4d3 #35333f #35333f
+client.urgent           #4f33ff #4f33ff #e3dfff #e3dfff #4f33ff
+client.placeholder      #35333f #13121c #c8c4d3 #35333f #35333f
+# ======================================================================================

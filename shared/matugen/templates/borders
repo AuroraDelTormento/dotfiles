@@ -1,0 +1,7 @@
+# ===================== BORDERS COLORS ============================
+client.focused          {{colors.primary.default.hex}} {{colors.primary.default.hex}} {{colors.on_primary.default.hex}} {{colors.secondary_fixed_dim.default.hex}} {{colors.primary.default.hex}}
+client.focused_inactive {{colors.outline_variant.default.hex}} {{colors.background.default.hex}} {{colors.on_surface_variant.default.hex}} {{colors.outline_variant.default.hex}} {{colors.outline_variant.default.hex}}
+client.unfocused        {{colors.surface_container_highest.default.hex}} {{colors.background.default.hex}} {{colors.on_surface_variant.default.hex}} {{colors.surface_container_highest.default.hex}} {{colors.surface_container_highest.default.hex}}
+client.urgent           {{colors.inverse_primary.default.hex}} {{colors.inverse_primary.default.hex}} {{colors.primary_fixed.default.hex}} {{colors.primary_fixed.default.hex}} {{colors.inverse_primary.default.hex}}
+client.placeholder      {{colors.surface_container_highest.default.hex}} {{colors.background.default.hex}} {{colors.on_surface_variant.default.hex}} {{colors.surface_container_highest.default.hex}} {{colors.surface_container_highest.default.hex}}
+# ======================================================================================

@@ -1,0 +1,5 @@
+include $HOME/.config/sway/custom/colors
+include $HOME/.config/sway/custom/decoration
+include $HOME/.config/sway/custom/autostart
+include $HOME/.config/sway/custom/bar
+include $HOME/.config/sway/custom/bindings

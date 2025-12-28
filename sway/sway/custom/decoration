@@ -1,0 +1,19 @@
+# ===================== BASIC STUFF ======================
+font pango: "Adwaita Sans", "JetBrains Mono Nerd Font Propo" 9
+# =================================================================
+
+# ===================== BORDERS & GAPS ============================
+# Gaps between windows
+gaps inner 8px
+gaps outer 4px
+
+# Border width
+default_border pixel 3px
+default_floating_border pixel 3px
+# =================================================================
+
+# ===================== BAR ============================
+bar {
+  swaybar_command waybar
+}
+# ================================================================

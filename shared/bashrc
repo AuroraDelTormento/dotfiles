@@ -1,0 +1,9 @@
+alias ls='eza -la --icons'
+
+if [ -f ~/.config/matugen/colors/sequences.txt ]; then
+    cat ~/.config/matugen/colors/sequences.txt
+fi
+
+eval "$(starship init bash)"
+
+fastfetch

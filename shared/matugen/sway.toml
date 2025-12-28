@@ -1,0 +1,47 @@
+[config.wallpaper]
+set = true
+
+command = "swww"
+
+arguments = ["img", "--transition-type", "center"]
+
+[templates.colors]
+input_path = '~/.config/matugen/templates/colors.txt'
+output_path = '~/.config/matugen/colors/colors.txt'
+
+[templates.rofi]
+input_path = '~/.config/matugen/templates/rofi.rasi'
+output_path = '~/.config/rofi/colors.rasi'
+
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-3.0/gtk.css'
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-4.0/gtk.css'
+
+[templates.bash]
+input_path = "~/.config/matugen/templates/sequences.txt"
+output_path = "~/.config/matugen/colors/sequences.txt"
+
+[templates.neovim]
+input_path = '~/.config/matugen/templates/nvim.lua'
+output_path = '~/.config/nvim/generated.lua'
+post_hook = 'pkill -SIGUSR1 nvim'
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/waybar.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+[templates.swaync]
+input_path = '~/.config/matugen/templates/swaync.css'
+output_path = '~/.config/swaync/themes/colors.css'
+post_hook = '~/.config/waybar/scripts/restart.sh'
+
+[templates.borders]
+input_path = '~/.config/matugen/templates/borders'
+output_path = '~/.config/sway/custom/colors'
+post_hook = 'swaymsg reload'
+
